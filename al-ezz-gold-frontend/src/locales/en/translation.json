@@ -1,0 +1,132 @@
+{
+  "app": {
+    "name": "Al-Ezz Gold",
+    "tagline": "Trusted in Every Karat"
+  },
+  "nav": {
+    "home":       "Home",
+    "products":   "Products",
+    "about":      "About",
+    "branches":   "Branches",
+    "contact":    "Contact",
+    "prices":     "Gold Prices",
+    "calculator": "Calculator",
+    "more":       "More"
+  },
+  "gold": {
+    "prices":       "Gold Prices",
+    "pricesTitle":  "Today's Gold Prices",
+    "pricePerGram": "Price per Gram",
+    "perGram":      "/ gram",
+    "perGramNote":  "Price per gram",
+    "perPiece":     "/ piece",
+    "jewelry":      "Gold Jewelry",
+    "jewelryDesc":  "The finest collections of gold jewelry",
+    "scrap":        "Gold Scrap",
+    "scrapDesc":    "We buy all types of old gold and scrap",
+    "coins":        "Gold Coins",
+    "coinsDesc":    "Rare and classic gold coins",
+    "bars":         "Gold Bars",
+    "barsDesc":     "Certified gold bars in various weights",
+    "swissBars":    "Swiss Bars",
+    "localBars":    "Local Bars",
+    "karat": {
+      "label": "Karat",
+      "k24":   "24 Karat",
+      "k22":   "22 Karat",
+      "k21":   "21 Karat",
+      "k18":   "18 Karat",
+      "k14":   "14 Karat"
+    },
+    "weight":    "Weight",
+    "gram":      "gram",
+    "today":     "Today's Prices",
+    "updatedAt": "Last updated"
+  },
+  "trade": {
+    "buy":     "Buy",
+    "sell":    "Sell",
+    "buyGold": "Buy Gold",
+    "sellGold":"Sell Gold",
+    "buyDesc": "We offer you the best prices when buying gold",
+    "sellDesc":"Get the highest price when selling your gold"
+  },
+  "currency": {
+    "ILS": "Shekel",
+    "USD": "Dollar",
+    "JOD": "Dinar",
+    "symbol": {
+      "ILS": "₪",
+      "USD": "$",
+      "JOD": "JD"
+    }
+  },
+  "common": {
+    "loading":   "Loading...",
+    "error":     "An error occurred",
+    "save":      "Save",
+    "cancel":    "Cancel",
+    "delete":    "Delete",
+    "edit":      "Edit",
+    "search":    "Search",
+    "currency":  "EGP",
+    "learnMore": "Learn More",
+    "viewAll":   "View All",
+    "backToHome":"Back to Home",
+    "mockNote":    "Prices are indicative — please contact us to confirm",
+    "offlineNote": "Showing cached prices"
+  },
+  "branches": {
+    "title":      "Our Branches",
+    "subtitle":   "Welcome to our jewelry branches",
+    "address":    "Address",
+    "phone":      "Phone",
+    "callUs":     "Call Us",
+    "whatsapp":   "WhatsApp",
+    "viewMap":    "View on Google Maps",
+    "mapLabel":   "Branch Location",
+    "hours":      "Working Hours",
+    "hoursValue": "Sat — Thu: 9:00 AM — 8:00 PM"
+  },
+  "calc": {
+    "title":       "Gold Price Calculator",
+    "weight":      "Weight",
+    "weightUnit":  "gram",
+    "weightPlaceholder": "e.g. 10.5",
+    "karat":       "Karat",
+    "result":      "Estimated Price",
+    "enterWeight": "Enter weight to calculate price",
+    "hint":        "Prices are indicative — please contact us to confirm"
+  },
+  "shop": {
+    "title":       "Shop",
+    "search":      "Search by name or type...",
+    "filters":     "Filters",
+    "showFilters": "Show Filters",
+    "hideFilters": "Hide Filters",
+    "clearFilters":"Clear Filters",
+    "results":     "product",
+    "noResults":   "No products match your search",
+    "noResultsHint":"Try changing your filters or search term",
+    "karat":       "Karat",
+    "category":    "Category",
+    "weight":      "Weight",
+    "weightAll":   "All Weights",
+    "w1_5":        "1 — 5g",
+    "w5_20":       "5 — 20g",
+    "w20_50":      "20 — 50g",
+    "w50plus":     "50g+",
+    "catJewelry":  "Jewelry",
+    "catCoins":    "Coins",
+    "catBars":     "Bars",
+    "catScrap":    "Scrap"
+  },
+  "banner": {
+    "payment": "Card payment (Visa) is available in-store only — No online payment"
+  },
+  "lang": {
+    "switch": "عربي",
+    "ar":     "Arabic",
+    "en":     "English"
+  }
+}
